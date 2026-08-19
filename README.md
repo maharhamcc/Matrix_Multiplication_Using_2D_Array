@@ -1,6 +1,6 @@
 # Matrix Multiplication Using 2D Array
 
-Name: Mohammad Ahnaf Hossain Arham
+Name: Mohammad Ahnaf Hossain Arham.
 Roll no : 2504110
 section : B (B2)
 
